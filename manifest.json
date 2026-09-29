@@ -1,0 +1,16 @@
+{
+  "name": "第一種衛生管理者 5択問題集",
+  "short_name": "衛生管理者",
+  "description": "第一種衛生管理者試験の公表問題を本番と同じ五肢択一で10問ランダム出題。科目を選べて、1問ごとに解説、100点満点で採点。",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eff4f5",
+  "theme_color": "#0f6474",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
